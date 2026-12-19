@@ -2,10 +2,10 @@
   "schema_version": 1,
   "repo": "ahmojo/codex-claude-transfer",
   "tracked_since": "2026-07-24",
-  "updated_at": "2026-12-18T09:28:05Z",
-  "clones_14d": 917,
-  "unique_cloners_14d": 209,
-  "tracked_total_clones": 4727,
+  "updated_at": "2026-12-19T09:04:27Z",
+  "clones_14d": 1345,
+  "unique_cloners_14d": 229,
+  "tracked_total_clones": 5167,
   "days": {
     "2026-07-24": {
       "clones": 65,
@@ -594,6 +594,10 @@
     "2026-12-17": {
       "clones": 25,
       "unique_cloners": 17
+    },
+    "2026-12-18": {
+      "clones": 440,
+      "unique_cloners": 38
     }
   },
   "snapshots": {
@@ -1374,13 +1378,19 @@
       "tracked_total_clones": 4702
     },
     "2026-12-18": {
+      "release_downloads": 4721,
       "clones_14d": 917,
       "unique_cloners_14d": 209,
-      "tracked_total_clones": 4727,
-      "release_downloads": 4721
+      "tracked_total_clones": 4727
+    },
+    "2026-12-19": {
+      "clones_14d": 1345,
+      "unique_cloners_14d": 229,
+      "tracked_total_clones": 5167,
+      "release_downloads": 4747
     }
   },
-  "clone_data_through": "2026-12-17",
+  "clone_data_through": "2026-12-18",
   "clone_metrics_stale": false,
-  "release_downloads": 4721
+  "release_downloads": 4747
 }
