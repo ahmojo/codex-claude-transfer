@@ -6,7 +6,7 @@ The command is **`cct`**.
 ![CI](https://github.com/ahmojo/codex-claude-transfer/actions/workflows/ci.yml/badge.svg)
 ![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go)
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Status](https://img.shields.io/badge/status-v2.1.4-blue)
+[![Release](https://img.shields.io/github/v/release/ahmojo/codex-claude-transfer)](https://github.com/ahmojo/codex-claude-transfer/releases/latest)
 
 > **Unofficial.** Not affiliated with or endorsed by OpenAI or Anthropic.
 > These tools' internals can change at any time and break this tool. Use at your
@@ -66,7 +66,7 @@ All recordings use throwaway demo sessions, never a real `~/.codex` or
 ## Install
 
 ```bash
-# From source (Go 1.26.9+ recommended for patched standard libraries)
+# From source (Go 1.26.12+ recommended for patched standard libraries)
 go install github.com/ahmojo/codex-claude-transfer/cmd/cct@latest
 ```
 
